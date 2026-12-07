@@ -1,6 +1,6 @@
 ## Hey there! I'm Phong Truong 👋
 
-Applied AI Engineer, Software Engineer <img src="https://img.shields.io/badge/made%20in-%E2%98%85-da251d?style=flat&labelColor=555555" alt="Made in Vietnam" />
+Applied AI Engineer, Software Engineer <img src="https://flagcdn.com/w40/vn.png" height="18" alt="Vietnam" />
 
 ## <img src="https://64.media.tumblr.com/tumblr_mc9uqd7o3B1qg6rkio1_500.gifv?raw=true" width="40" alt="icon" /> About Me
 

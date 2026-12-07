@@ -1,7 +1,7 @@
 <h2>Hey there! I'm Phong Truong 👋</h2>
 
 <p>
-  AI Engineer, Software Engineer
+  Applied AI Engineer, Software Engineer
   <img src="https://flagcdn.com/w40/vn.png" height="18" alt="Vietnam" />
 </p>
 
@@ -23,13 +23,7 @@
 </p>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/phongtruongvan/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a> | 
-  <a href="https://github.com/vanphong205">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a> | 
-  <a href="https://www.youtube.com/@phongtruongvan205">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a> | 
+  <a href="https://www.linkedin.com/in/phongtruongvan/" style="text-decoration:none;"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/vanphong205" style="text-decoration:none;"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.youtube.com/@phongtruongvan205" style="text-decoration:none;"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>

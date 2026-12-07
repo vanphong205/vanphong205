@@ -5,7 +5,7 @@
   <img src="https://flagcdn.com/w40/vn.png" height="18" alt="Vietnam" />
 </p>
 
-<h2>✨ About Me</h2>
+<h2><img src="https://i.giphy.com/c09yiyePL8zo25DqPf.webp" width="50" alt="capybara" /> About Me</h2>
 
 <ul>
   <li>

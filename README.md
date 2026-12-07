@@ -9,7 +9,7 @@
 
 <ul>
   <li>
-    🌟 I'm passionate about technology and love researching <strong>AI</strong>, from <strong>Computer Vision</strong> to <strong>RAG</strong>, <strong>AI agents</strong>, and <strong>small language models</strong>, always with the goal of turning ideas into products people can use.
+    🌟 I'm passionate about technology and love researching <strong>AI</strong>, from <strong>Computer Vision</strong> to <strong>RAG</strong>, <strong>AI agents</strong>, and <strong>small language models</strong>, <strong>LLM</strong>, always with the goal of turning ideas into products people can use.
   </li>
   <li>
     🛠️ With solid <strong>software development</strong> skills, I build reliable, scalable systems around AI models, so they work well beyond the demo.

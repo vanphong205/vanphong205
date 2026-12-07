@@ -5,7 +5,7 @@
   <img src="https://flagcdn.com/w40/vn.png" height="18" alt="Vietnam" />
 </p>
 
-<h2><img src="https://media.giphy.com/media/2L2KFokV2xBgAziFL8/giphy.gif" width="50" alt="capybara" /> About Me</h2>
+<h2><img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWJ0ZTh6cnQ3aXQ0YW1kMGtyM3hiNTc2MnRrbno1dHYxa3d4d2NqdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HRPlCNxx9fprIHgtXu/giphy.gif" width="50" alt="capybara" /> About Me</h2>
 
 <ul>
   <li>
